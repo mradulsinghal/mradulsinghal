@@ -12,4 +12,3 @@ Portfolio: [meetmradul.xyz](https://meetmradul.xyz)
 
 ### Contact
 - Email: mradulsinghal04@gmail.com
-- Portfolio: [meetmradul.xyz](https://meetmradul.xyz)
